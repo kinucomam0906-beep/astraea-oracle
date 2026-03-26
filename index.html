@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Astraea Oracle</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; padding: 40px; }
+    button { padding: 10px 20px; font-size: 16px; }
+    .result { margin-top: 30px; font-size: 18px; }
+  </style>
+</head>
+<body>
+  <h1>Astraea Oracle</h1>
+  <p>ボタンを押すと、今日のカードメッセージが1つ表示されます。</p>
+  <button onclick="drawCard()">カードを引く</button>
+
+  <div class="result" id="result"></div>
+
+  <script>
+    const cards = [
+      "カード1：あなたの直感を信じて行動するときです。",
+      "カード2：今日は休息を大切にして、心と体を整えましょう。",
+      "カード3：新しい出会いやチャンスが近づいています。"
+    ];
+
+    function drawCard() {
+      const i = Math.floor(Math.random() * cards.length);
+      document.getElementById("result").textContent = cards[i];
+    }
+  </script>
+</body>
+</html>
